@@ -1,0 +1,262 @@
+html {
+    font-family: "Limn Sans";
+    margin: 0;
+    padding: 0;
+    background-color: #ff9955;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+header {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.HeaderVideo {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+h1 {
+    font-size: 2em;
+    color: #ffffff;
+}
+
+p {
+    font-size: 1.2em;
+    color: #ffffff;
+}
+
+.Intro {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 2em;
+    background-color: #b87049;
+    max-width: 35em;
+    width: 100%;
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+    box-shadow: 5px 5px 4px 0px rgba(0, 0, 0, 0.12);
+}
+
+main {
+    display: grid;
+    width: min(calc(100% - 2em), 70em);
+    margin: 4em auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-content: center;
+    justify-items: center;
+    gap: 2em;
+}
+
+.About {
+    text-align: center;
+    padding: 2em;
+    background-color: #b87049;
+    width: 100%;
+    max-width: 35em;
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+    box-shadow: 5px 5px 4px 0px rgba(0, 0, 0, 0.12);
+}
+
+.Other {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: center;
+    gap: 1em;
+    grid-column: 1 / -1;
+    justify-self: center;
+    text-align: center;
+    padding: 2em;
+    background-color: #b87049;
+    max-width: 70em;
+    width: 100%;
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+    box-shadow: 5px 5px 4px 0px rgba(0, 0, 0, 0.12);
+}
+
+@media (max-width: 45em) {
+    main {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .Other {
+        grid-column: auto;
+        flex-wrap: wrap;
+    }
+}
+
+.Socials {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    width: fit-content;
+    max-width: none;
+    margin-inline: auto;
+    padding: 1em;
+    gap: 1em;
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+}
+
+.SocialsList {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    margin: 0;
+    padding: 0;
+}
+
+.Socials a {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.Socials h1 {
+    margin: 0 0 0.5em;
+}
+
+.DiscordIcon {
+    display: block;
+    width: 2em;
+    height: 2em;
+    flex-shrink: 0;
+}
+
+.GitHubIcon {
+    display: block;
+    width: 2em;
+    height: 2em;
+    flex-shrink: 0;
+}
+
+.RobloxIcon {
+    display: block;
+    width: 2em;
+    height: 2em;
+    flex-shrink: 0;
+}
+
+li {
+    list-style-type: disc;
+    float: left;
+    font-size: 1.2em;
+    color: #ffffff;
+}
+
+.AboutList {
+    margin: 0;
+    padding-left: 1.5em;
+    text-align: left;
+}
+
+.LikesList {
+    margin: 0;
+    padding-left: 1.5em;
+    text-align: left;
+}
+
+.DNIList {
+    margin: 0;
+    padding-left: 1.5em;
+    text-align: left;
+}
+
+button {
+    position: relative;
+    top: -1em;
+    background-color: #b65b2b;
+    ;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 5px;
+    padding: 0.5em 1em;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffffff;
+    color: #b65b2b;
+}
+
+.favGame {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0;
+    background-color: #b87049;
+    width: 30em;
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+    box-shadow: 5px 5px 4px 0px rgba(0, 0, 0, 0.3);
+}
+
+.Music {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 0;
+    background-color: #b87049;
+    width: 30em;
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+    box-shadow: 5px 5px 4px 0px rgba(0, 0, 0, 0.3);
+}
+
+.Music,
+.favSong,
+.favArtist {
+    width: 100%;
+    max-width: 30em;
+}
+
+.favSong {
+    text-align: center;
+    padding: 1em;
+    width: 30em;
+    border-radius: 10px;
+}
+
+.favArtist {
+    text-align: center;
+    padding: 1em;
+    width: 30em;
+    border-radius: 10px;
+}
+
+.favGameIcon {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 25em;
+    object-fit: contain;
+    border-radius: 10px;
+    padding: 1em;
+}
